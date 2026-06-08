@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Voice Translate</string>
+    <string name="subtitle_hint">Real-time speech translation subtitles</string>
+    <string name="speak_language">Speak language</string>
+    <string name="translate_to">Translate to</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+</resources>
